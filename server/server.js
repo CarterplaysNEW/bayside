@@ -1,12 +1,13 @@
 // Bayside multiplayer server. Keeps a list of player-made servers ("rooms") and passes messages between the people in each one.
 // Nothing is written to disk and no personal data is kept: a room only lives while somebody is in it.
 const http=require('http'),{WebSocketServer}=require('ws'),crypto=require('crypto');
-const PORT=process.env.PORT||10000,MAXROOMS=80,MAXCONN=300,PERIP=10,VER=1;
+const PORT=process.env.PORT||10000,MAXROOMS=80,MAXCONN=300,PERIP=10,VER=2,OLD=1;
 const rooms=new Map(),conns=new Set(),ips=new Map();
 const clean=(s,n)=>String(s??'').normalize('NFKC').replace(/[\p{C}\p{Zl}\p{Zp}<>]/gu,'').replace(/\s+/g,' ').trim().slice(0,n);
 const code=()=>{const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';let s;do{s='';for(const b of crypto.randomBytes(5))s+=A[b%A.length]}while(rooms.has(s));return s};
 const pub=r=>({id:r.id,name:r.name,n:r.p.size,max:r.max,priv:!!r.key,lock:r.lock,owner:r.p.get(r.owner)?.name||''});
-const list=()=>[...rooms.values()].filter(r=>!r.hidden&&r.p.size).sort((a,b)=>b.p.size-a.p.size).slice(0,60).map(pub);
+// people only see servers that run the same version of the game, because the map changes between versions
+const list=v=>[...rooms.values()].filter(r=>!r.hidden&&r.p.size&&(!v||r.v===v)).sort((a,b)=>b.p.size-a.p.size).slice(0,60).map(pub);
 const srv=http.createServer((q,s)=>{const H={'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'};const u=(q.url||'/').split('?')[0];
   if(u==='/health'){s.writeHead(200,{...H,'Content-Type':'text/plain'});return s.end('ok')}
   if(u==='/servers'){s.writeHead(200,{...H,'Content-Type':'application/json'});return s.end(JSON.stringify({v:VER,players:[...rooms.values()].reduce((a,r)=>a+r.p.size,0),rooms:list()}))}
@@ -34,12 +35,12 @@ const ADMIN={
   tidy:r=>{r.obj.clear();r.props=[];all(r,{t:'tidy'})},
   close:r=>{for(const v of[...r.p.values()]){send(v,{t:'out',why:'The server was closed by its owner.'});leave(v)}rooms.delete(r.id)}};
 const MSG={
-  hi(c,m){c.name=clean(m.name,16)||'Player';c.char=/^[MF]\d\d$/.test(m.char)?m.char:'M17';c.mob=!!m.mob;c.key=/^[a-z0-9]{12,40}$/.test(m.key)?m.key:'';c.ok=m.v===VER;send(c,{t:'welcome',v:VER,ok:c.ok,rooms:list()});if(c.room)all(c.room,{t:'p~',p:card(c)})},
-  list(c){send(c,{t:'list',rooms:list()})},
+  hi(c,m){c.name=clean(m.name,16)||'Player';c.char=/^[MF]\d\d$/.test(m.char)?m.char:'M17';c.mob=!!m.mob;c.key=/^[a-z0-9]{12,40}$/.test(m.key)?m.key:'';c.v=m.v|0;c.ok=c.v>=OLD&&c.v<=VER;send(c,{t:'welcome',v:VER,ok:c.ok,rooms:list(c.v)});if(c.room)all(c.room,{t:'p~',p:card(c)})},
+  list(c){send(c,{t:'list',rooms:list(c.v)})},
   create(c,m){if(!c.ok)return send(c,{t:'err',m:'Your game is too old for this server. Get the newest version from the website.'});if(rooms.size>=MAXROOMS)return send(c,{t:'err',m:'Too many servers are running right now. Try again in a bit.'});
-    const r={id:code(),name:clean(m.name,28)||c.name+"'s server",max:Math.min(12,Math.max(2,m.max|0||8)),key:clean(m.key,20),hidden:!!m.hidden,lock:false,owner:0,ownerKey:c.key,host:-1,p:new Map(),obj:new Map(),props:[],ban:new Set(),set:{},world:{hour:Number.isFinite(m.hour)?m.hour:17.15,rain:!!m.rain,stop:false,traffic:'normal'},last:null};rooms.set(r.id,r);join(c,r)},
-  join(c,m){const r=rooms.get(clean(m.id,8).toUpperCase());if(!r)return send(c,{t:'err',m:'That server is not there any more.'});if(!c.ok)return send(c,{t:'err',m:'Your game is too old for this server. Get the newest version from the website.'});const own=c.key&&c.key===r.ownerKey;if(r.ban.has(c.key))return send(c,{t:'err',m:'You can not join this server.'});if(r.lock&&!own)return send(c,{t:'err',m:'The owner has locked this server.'});if(r.p.size>=r.max)return send(c,{t:'err',m:'This server is full.'});if(r.key&&!own&&clean(m.key,20)!==r.key)return send(c,{t:'code',id:r.id,name:r.name,bad:!!m.key});join(c,r)},
-  leave(c){leave(c);send(c,{t:'left'});send(c,{t:'list',rooms:list()})},
+    const r={id:code(),v:c.v,name:clean(m.name,28)||c.name+"'s server",max:Math.min(12,Math.max(2,m.max|0||8)),key:clean(m.key,20),hidden:!!m.hidden,lock:false,owner:0,ownerKey:c.key,host:-1,p:new Map(),obj:new Map(),props:[],ban:new Set(),set:{},world:{hour:Number.isFinite(m.hour)?m.hour:17.15,rain:!!m.rain,stop:false,traffic:'normal'},last:null};rooms.set(r.id,r);join(c,r)},
+  join(c,m){const r=rooms.get(clean(m.id,8).toUpperCase());if(!r)return send(c,{t:'err',m:'That server is not there any more.'});if(!c.ok)return send(c,{t:'err',m:'Your game is too old for this server. Get the newest version from the website.'});if(r.v!==c.v)return send(c,{t:'err',m:r.v>c.v?'This server uses a newer version of the game. Get it from the website.':'This server uses an older version of the game. Ask its owner to update.'});const own=c.key&&c.key===r.ownerKey;if(r.ban.has(c.key))return send(c,{t:'err',m:'You can not join this server.'});if(r.lock&&!own)return send(c,{t:'err',m:'The owner has locked this server.'});if(r.p.size>=r.max)return send(c,{t:'err',m:'This server is full.'});if(r.key&&!own&&clean(m.key,20)!==r.key)return send(c,{t:'code',id:r.id,name:r.name,bad:!!m.key});join(c,r)},
+  leave(c){leave(c);send(c,{t:'left'});send(c,{t:'list',rooms:list(c.v)})},
   chat(c,m){const r=c.room;if(!r||c.mute)return;const x=clean(m.m,140);if(!x)return;const n=Date.now();c.ch=(c.ch||[]).filter(t=>n-t<8000);if(c.ch.length>5)return;c.ch.push(n);all(r,{t:'chat',s:c.slot,m:x})},
   admin(c,m){const r=c.room;if(r&&r.owner===c.slot&&Object.hasOwn(ADMIN,m.a))ADMIN[m.a](r,c,m)},
   away(c,m){c.away=!!m.on;if(c.room)pickHost(c.room)},
