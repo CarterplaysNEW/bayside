@@ -1,0 +1,106 @@
+BAYSIDE - credits and licences
+==============================
+Everything here is free to use. The models were converted, resized, simplified and recoloured for this game.
+If you share the game with anyone, keep this file with it: most of these licences ask for the makers to be named.
+
+VEHICLES
+Aurora Concept    "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, from a CC0 model by Unity Fan. CC BY 4.0. github.com/KhronosGroup/glTF-Sample-Assets
+The next eleven come from Stunt Rally 3 (github.com/stuntrally/stuntrally3), imported there by CryHam:
+Goblin V12        ollitei, CC BY. sketchfab.com (Fictional supercar - V12 Goblin)
+Vortex LP         hasapeta, CC BY. blendswap.com/blends/view/74455
+Falcon GT-R       MasterLife, CC BY
+Kitsune 86        Socksthecat, CC BY 4.0. sketchfab.com (Subaru BRZ Varis)
+Baron M           Neubi, CC0. blendswap.com/blends/view/19869
+Rally S           lubomircenovsky, CC BY-SA 3.0. blendswap.com/blends/view/47523
+Pocket Rocket     ANDREO12, CC BY 4.0. sketchfab.com (Hyundai i20)
+Nomad 4x4         clarabox, CC0. blendswap.com/blends/view/18708
+Bronson Pickup    computergeekman, CC BY-SA. blendswap.com/blends/view/46446
+Old Hauler        irokrhus, CC0. blendswap.com/blends/view/66103
+Stomper           aleksandr.yatsenco, CC BY 4.0. sketchfab.com (Drunk monster truck)
+City Coach, Fire Engine, Ambulance, Titan SUV, City Hatch, Eco Sedan: Gazebo model database, (c) 2012 Nathan Koenig, CC BY 3.0. github.com/osrf/gazebo_models
+
+REAL MODELS AND ANIMALS (version 3.4)
+All from Sketchfab, licence CC BY 4.0 (creativecommons.org/licenses/by/4.0). Changed for this game: simplified, resized, recoloured, and for the animals extra movements were added.
+Aeroplane         "Low Poly Boeing 787 Dreamliner" by Mauro3D. sketchfab.com/3d-models/low-poly-boeing-787-dreamliner-50baa323fabd49a6b861096cb88e5c25
+Beach balls       "Beach Ball (Free Download)" by Tommyleenev. sketchfab.com/models/c915a99e9bae4dbe8dd7be3215e19ba0
+Beach umbrellas   "Beach Umbrella" by stealth86. sketchfab.com/3d-models/beach-umbrella-1014ad7c8a4c4aa8ba5e88fc6151aa4f
+Benches           "Wooden Park Bench" by TheMadraver. sketchfab.com/3d-models/wooden-park-bench-e53ad46c604c44e59a98bad27041cb19
+Bicycles          "bicycle" by local.yany. sketchfab.com/3d-models/bicycle-8db2d442b58045baac2edfc5e9ee11e3
+Bins              "Garbage Bin" by Daniil Kulinich. sketchfab.com/3d-models/garbage-bin-9044ac8d545747e3959278fbe36fce8b
+Buoys             "Harbor Navigation Buoy" by MisterH. sketchfab.com/3d-models/harbor-navigation-buoy-62f7c151f4c048508b8cf5526f8588f9
+Butterflies       "Borboleta Azul - Butterfly" by Lancaster Modelagem 3D. sketchfab.com/3d-models/borboleta-azul-butterfly-ab9192b6bc8f49e3baed63e984c7073a
+Cool boxes        "Cooler Coleman" by liebherr996litronic. sketchfab.com/3d-models/cooler-coleman-555a0d332adb4806a595bd26a176178f
+Crabs             "Dancing Crab - Uca Mjoebergi" by Bohdan Lvov. sketchfab.com/models/280863886fee409ab3c8168f07caa89f
+Deck chairs       "Beach Chair" by stealth86. sketchfab.com/3d-models/beach-chair-57e9477018d244378302070a8738b566
+Dolphins          "Common Dolphin" by kenchoo. sketchfab.com/3d-models/common-dolphin-12c27d41204f4b92895e36072b0ba8a6
+Ferris wheel      "Ferris wheel" by PureUgliness. sketchfab.com/3d-models/ferris-wheel-675ab80b477b40f280b7311f81fee730
+Fishing rods      "Fishing Rod" by Inuciian. sketchfab.com/3d-models/fishing-rod-ab78aaf5ea154edcabdc118196916ddd
+Flowers and pots  "Geranium Flowering Plants Free" by Nicholas-3D. sketchfab.com/3d-models/geranium-flowering-plants-free-01fa24aac87f4b62bd51c36c55c297d6
+Flying gulls      "Ring-Billed Gull - in Flight" by osuecampus. sketchfab.com/3d-models/ring-billed-gull-in-flight-fba809cd4766411bb8c4236e9da606bc
+Flying pigeons    "Pigeon" by hendrikReyneke. sketchfab.com/3d-models/pigeon-8cdbd8890ed84c228191cbe6241b420d
+Food trucks       "Food Truck" by sandrafaki. sketchfab.com/3d-models/food-truck-9a179f9803734a3e95630727b9db3477
+Hot air balloons  "PBR Hot Air Balloons" by Ferocious Industries. sketchfab.com/3d-models/pbr-hot-air-balloons-b7931f6bde8f4e4694f6bb2f9f24b39b
+Life rings        "life ring" by vslite. sketchfab.com/3d-models/life-ring-327d8ea4621a4bada51edcb002c80fc8
+Lighthouse and rocks"LightHouse" by DoobiDooba. sketchfab.com/3d-models/lighthouse-0c58bdf80b5b4f1cb858dd12fad416c3
+Picnic tables     "Wooden Picnic Table - 4096px²" by Mark Peters. sketchfab.com/3d-models/wooden-picnic-table-4096px2-c7d39c0bcee04553894d0de081d3aa9c
+Pier lamps        "Street light" by sosamatisosa. sketchfab.com/3d-models/street-light-b804017a7ac54fba85a5cf3a571bda96
+Pigeons           "Pigeon" by kenchoo. sketchfab.com/3d-models/pigeon-ddd5ef4a94eb4159937a9de25c45697c
+Rowing boats      "Fishing boat" by Pabooklas. sketchfab.com/3d-models/fishing-boat-f4b38ccf5ffb46018aa7931c0e106654
+Sailing boats     "Sailboat" by Sergei. sketchfab.com/models/76d0b1e24be14d2f9a524bfce3001aeb
+Shells            "Colorful Seashell" by Taylor. sketchfab.com/3d-models/colorful-seashell-7693ada7661c4035969961c6124d320b
+Standing gulls    "Seagull" by Bwinji Shamutete. sketchfab.com/3d-models/seagull-dd79fddb754f47caa3145e7d184e3e58
+Starfish          "Starfish" by kodai100. sketchfab.com/3d-models/starfish-10d31cb05a1844bb89e83ec0827196d9
+Traffic lights    "Traffic light" by Oliwier.Rog. sketchfab.com/3d-models/traffic-light-40ee8cfe1545485a843b6390005e2783
+Turtles           "Sea Turtle" by Eloi. sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31
+Umbrellas         "umbrella" by kowbassen. sketchfab.com/3d-models/umbrella-99ab368be9eb474d9db3fa84ae68960e
+Yachts            "Yacht" by Sergei. sketchfab.com/3d-models/yacht-0dd451f295d049cea20c17d3ffa87ee3
+
+TRAIN
+Red line train (JFR1) from LibreTrainSim by Jean3219 / Jean28518, CC0. libretrainsim.org
+
+PEOPLE
+Microsoft Rocketbox avatars and animations, (c) 2020 Microsoft, MIT licence. github.com/microsoft/Microsoft-Rocketbox
+
+BUILDINGS AND STREET THINGS
+Skyscrapers       "12 Buildings" by raytrace, CC BY. blendswap.com/blends/view/69593. Textures by Calinou, CC BY-SA 3.0
+Brick buildings   DennisH2010 (CC BY, blendswap 67727 and 67817), victorbied1 (CC BY, blendswap 71056), Reino (CC BY-SA, blendswap 73728)
+Corner shop       KainEden, CC BY 3.0. opengameart.org/content/supermarket
+Houses, flats, shops, school, police, fire and petrol stations, lamps, hydrants, bins, cones and so on: Gazebo model database, CC BY 3.0 (as above)
+
+TREES AND PLANTS
+Oak, elm, beech and coconut palm: LordSamueliSolo and LadyLionStudios, CC BY 4.0
+Date palm: evolveduk, CC BY 4.0.  Fan palm: TreDe / luigi_disilvestre, CC BY 4.0
+Pines: Stunt Rally.  Bushes: yughues / Nobiax (CC0) and OliverMH (CC BY)
+
+FURNITURE AND THINGS INSIDE THE SHOPS
+Bookshelves, sofas, beds, tables, chairs, kitchen, computers, gym bench, warehouse shelves, boxes, pallet jack and bins: AWS RoboMaker sample worlds (bookstore, small house, small warehouse) by Amazon.com, MIT No Attribution licence. github.com/aws-robotics
+Shop buildings, arcade machines, counters, food stalls and the pier: made for this game
+
+TEXTURES
+Shop signs, menus, posters, bricks, floors and goods on the shelves: made for this game. Lettering: Anton, Bitter and DM Sans (SIL Open Font License)
+Clouds, sea foam, signs and posters: made for this game
+Asphalt, concrete and paving: ambientCG, CC0, via OSM2World default style (CC0)
+Grass, rock, sand and forest floor: yughues / Nobiax, CC0, via Stunt Rally
+Water ripples: three.js examples, MIT
+
+SOUNDS
+Engines: CryHam, CC BY 4.0, recorded in engine-sim by Ange Yaghi. Used via Stunt Rally
+Rain: jimsim, CC BY 4.0. freesound.org/people/jimsim/sounds/238155
+Crash and gear sounds: made by CryHam from sounds by Halleck, Artninja, CGEffex (CC BY 4.0), barrigan and The_Matt_Freeman (CC BY 3.0). freesound.org
+Real recordings, all CC0 (public domain), found through the sound lists of github.com/smarty-kiki/game, github.com/Warycarpert12/abyssonata and github.com/funcoder/omarchy-ambient:
+Waves: VMan533, chris_dagorne. Beach people: Anya_Media. Birds and palm wind: felix.blume. Crickets: PhilllChabbb. City: nickpursehouse, janbezouska. Cafe: billdancourtney. Water under the pier: Joseph SARDIN (bigsoundbank.com)
+Gulls: Soojay, craigsmith, henner1964, Ambientsoundapp, US National Park Service. Dolphins: jfournier18 and an Atlantic spotted dolphin recording (freesound 385796). Crabs: stuniverso, Vrymaa. Splashes: Bird_man, lurpsis. Thunder: Joseph SARDIN
+Footsteps: Noted451, kbeezy88, kyles, launemax, SpliceSound, JohnsonBrandEditing, Joseph SARDIN, Kenney (kenney.nl)
+Cars: jackthemurray, NachtmahrTV, nmscher, hz37, GiocoSound, keweldog, MicktheMicGuy, 15HPanska_Ruttner_Jan, yfjesse, AmishRob, trezz77. Doors: amholma, 3bagbrew. Tills and coins: Zott820, cognito perceptu, florianreichelt, altfuture. Knocks: TRP, Kenney. All on freesound.org unless noted
+The radio, tyre squeal, wind, train, chimes and fireworks are generated by the game itself.
+Spoken lines use the voices built into Windows or Android.
+
+CODE LIBRARIES
+three.js (MIT), Rapier physics by Dimforge (Apache 2.0), postprocessing by Raoul van Rueschen (Zlib), N8AO (CC0), meshoptimizer (MIT)
+The .exe runs on Electron (MIT) and Chromium. Their licences are in the "Bayside files" folder (LICENSE and LICENSES.chromium.html).
+
+LICENCE TEXTS
+CC BY 3.0      creativecommons.org/licenses/by/3.0      CC BY 4.0      creativecommons.org/licenses/by/4.0
+CC BY-SA 3.0   creativecommons.org/licenses/by-sa/3.0   CC0            creativecommons.org/publicdomain/zero/1.0
+Apache 2.0     apache.org/licenses/LICENSE-2.0
+MIT: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
